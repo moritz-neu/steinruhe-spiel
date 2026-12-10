@@ -1,0 +1,1 @@
+export{n as dienste}from"./konto-nicht-eingerichtet-ukzCCJFU.js";
